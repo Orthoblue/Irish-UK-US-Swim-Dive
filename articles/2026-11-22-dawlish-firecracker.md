@@ -8,6 +8,9 @@ region: "South West England"
 clubs:
   - Plymouth College Aquatics
   - Tavistock
+  - Torquay Leander
+  - Exeter City
+  - Tiverton
 swimmers:
   - Harry Stevens
   - Libby Ritchie
@@ -26,7 +29,7 @@ swimmers:
 
 Plymouth College Aquatics brought a compact squad to the Dawlish Firecracker and left with one of the biggest medal hauls of the weekend. Run by Dawlish Swimming Club as a Level 3 short-course gala at Plymouth Life Centre on 21–22 November, the meet was swum as age-group timed finals, and the official results list around 320 swimmers from 16 clubs.
 
-Compiled from those official results, Plymouth College Aquatics recorded 32 gold, 13 silver and 13 bronze medals from 19 swimmers. Only the club listed as TQLW, with 35, won more events.
+Compiled from those official results, Plymouth College Aquatics recorded 32 gold, 13 silver and 13 bronze medals from 19 swimmers. Only Torquay Leander, with 35, won more events.
 
 Harry Stevens, 11, was the college's star turn, winning seven boys' 11 events: the 200m freestyle in 2:29.12, the 100m freestyle in 1:09.14, the 50m breaststroke in 41.20, the 100m breaststroke in 1:31.39, the 200m breaststroke in 3:15.91, the 100m individual medley in 1:20.29 and the 200m individual medley in 2:52.26. He added silver in the 200m backstroke in 2:47.49. Clubmate Diego Clark, 11, won the 50m backstroke (35.11) and 50m butterfly (34.15).
 
@@ -42,7 +45,7 @@ Tavistock sent a team of four, and Lottie Squire, 12, made it count. She won the
 
 Plymouth Leander, Devonport Royal, Caradon, Millfield and Mount Kelly do not appear in the published results.
 
-Across the wider meet, the club listed as TQLW led the event-win count with 35, ahead of EXCW with 31 and TIVW with 26. Host club Dawlish won 11. The busiest winner was Elli Cochran, 15, of TIVW, who won eight women's 15 events, including the 200m freestyle in 2:16.23 and the 200m individual medley in 2:34.06. Jensen Pawson-Powell, 10, and Josephine Pawson-Powell, 11, both of TQLW, won six events each.
+Across the wider meet, Torquay Leander led the event-win count with 35, ahead of Exeter City with 31 and Tiverton with 26. Host club Dawlish won 11. The busiest winner was Elli Cochran, 15, of Tiverton, who won eight women's 15 events, including the 200m freestyle in 2:16.23 and the 200m individual medley in 2:34.06. Jensen Pawson-Powell, 10, and Josephine Pawson-Powell, 11, both of Torquay Leander, won six events each.
 
 **Selected official results**
 
