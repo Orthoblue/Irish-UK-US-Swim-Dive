@@ -1,0 +1,12 @@
+{%- comment -%}
+  NCAA articles from articles/, identified by "ncaa" in the
+  filename slug, in competition-date order, newest first.
+{%- endcomment -%}
+{%- include select-articles.html -%}
+{%- assign ncaa_articles = "" | split: "," | shift -%}
+{%- for article in articles -%}
+  {%- assign ncaa_slug = article.name | split: "." | first | downcase -%}
+  {%- if ncaa_slug contains "ncaa" -%}
+    {%- assign ncaa_articles = ncaa_articles | push: article -%}
+  {%- endif -%}
+{%- endfor -%}
