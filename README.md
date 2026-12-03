@@ -40,7 +40,7 @@ The story, then results tables, then a Sources list of URLs.
 
 - `date` is an unquoted `YYYY-MM-DD`. It is the date used for ordering.
 - `title`, `meet`, `location`, `summary`, `region`, `clubs`, and `swimmers` are optional.
-- `region` is a short label such as `Northern Ireland`, `South West England`, `Ireland`, or `USA`.
+- `region` is a short label. The site’s filters use, in this order, `UK`, `USA`, `Ireland`, `Northern Ireland`, `England`, `Scotland`, and `Wales`. Aliases such as `South West England` or `US` are mapped to those labels at build time; see [`_data/regions.yml`](_data/regions.yml). Comma-separated values are allowed for a story that covers more than one, for example `Ireland, UK, USA`. A value that does not map, such as `International`, stays on the article but is not a standard filter option.
 - `clubs` and `swimmers` are YAML lists. Name the swimmers the story is about, not every row of a results table.
 - An article in `articles/` with no `region` in its front matter or in `_data/article_tags.yml` is treated as region `USA` and club `Auburn University`. Those are the Auburn recaps, which omit a region.
 - A missing title falls back to the file name, and a missing date falls back to the date in the file name.
@@ -103,7 +103,7 @@ summary: "One or two sentences."
 The weekly story.
 ```
 
-`region` is shown as written. Current values are `US`, `UK`, and `Ireland`. `International` can be added later. There is no `meet` field. The page is ordered by `date`, newest first, then by title. A new file in `diving/articles/` is picked up on the next build with no other change.
+`region` uses the same labels and aliases as the swimming articles (`US` is shown as `USA`). A value that does not map, such as `International`, stays on the story but is not a standard filter option. There is no `meet` field. The page is ordered by `date`, newest first, then by title. A new file in `diving/articles/` is picked up on the next build with no other change.
 
 The diving results dashboard is the five files in `diving/dashboard/` (`index.html`, `dv0.js`, `dv1.js`, `meets.js`, `summary.json`). They are copied as static files and served at `/diving/dashboard/`. A weekly sync can overwrite those five files in place. Do not rename them or add front matter; Jekyll would then stop copying them unchanged.
 
