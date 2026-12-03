@@ -14,7 +14,7 @@
   {%- assign on_ncaa = true -%}
 {%- endif -%}
 <ul class="nav-list">
-  <li><a href="{{ '/' | relative_url }}"{% if here == "/" or here == "/index.html" %} aria-current="page"{% endif %}>Home</a></li>
+  <li><a href="{{ '/' | relative_url }}"{% if here == "/" or here == "/index.html" %} aria-current="page"{% endif %}>Swimming</a></li>
   <li><a href="{{ '/articles/' | relative_url }}"{% if on_swim_articles %} aria-current="page"{% endif %}>Articles</a></li>
   <li><a href="{{ '/ncaa/' | relative_url }}"{% if on_ncaa %} aria-current="page"{% endif %}>US College (NCAA)</a></li>
   <li><a href="{{ '/results/' | relative_url }}"{% if here == "/results/" or here == "/results/index.html" %} aria-current="page"{% endif %}>Results</a></li>
