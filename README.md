@@ -50,7 +50,7 @@ The story, then results tables, then a Sources list of URLs.
 - The file needs the `---` front matter block so it is treated as a page. Extra fields are fine.
 - A file whose name starts with `_`, or one with `published: false` in the front matter, is left unpublished.
 
-The Articles page can filter by region, club, swimmer, and meet, and can search the text. A filtered view is a normal link, for example `/articles/?region=Northern+Ireland&club=Lisburn+City+Swimming+Club`. Region and club tags on each card and article open that view.
+The Swimming page can filter by region, club, swimmer, and meet, and can search the text. A filtered view is a normal link, for example `/swimming/?region=Northern+Ireland&club=Lisburn+City+Swimming+Club`. The same list is also at `/articles/`. Region and club tags on each card and article open that view. Filtering hides non-matching recaps and keeps the remaining list in date order, newest first.
 
 ### Tags for articles that are already published
 
@@ -73,10 +73,12 @@ Writers adding a new recap should put `region`, `clubs`, and `swimmers` in the a
 
 | Page | URL |
 | --- | --- |
-| Home | `/` |
-| Articles | `/articles/` |
+| News | `/` |
+| Swimming | `/swimming/` |
+| Articles (same list as Swimming) | `/articles/` |
+| US College (NCAA) | `/ncaa/` |
 | Results | `/results/` |
-| Diving Weekly | `/diving/` |
+| Diving | `/diving/` |
 | Diving Results | `/diving/results/` |
 | Links | `/links/` |
 | About | `/about/` |
@@ -85,7 +87,9 @@ The Results page embeds [https://orthoblue.github.io/swim-results/](https://orth
 
 ## Diving
 
-Diving Weekly is a separate section. Its stories are not listed with the swimming articles.
+Diving is a separate section. Its stories are not listed on the Swimming page, but they appear with swimming headlines on the News page, newest first.
+
+The News ticker at the top of the homepage scrolls the latest headlines, with world records first (a WR badge). A story is treated as a world record when its front matter has `world_record: true`, or when its title, summary or tags mention “world record”. Extra or shorter ticker lines can be added in [`_data/ticker.yml`](_data/ticker.yml).
 
 **Path:** `diving/articles/YYYY-MM-DD-slug.md`
 
