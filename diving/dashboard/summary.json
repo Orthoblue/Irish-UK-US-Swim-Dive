@@ -1,25 +1,25 @@
 {
- "built": "2026-12-04 06:15 CT",
- "rows": 7725,
- "meets": 179,
- "divers": 2501,
+ "built": "2026-12-11 06:06 CT",
+ "rows": 8343,
+ "meets": 184,
+ "divers": 2771,
  "by_region": {
-  "US": 6253,
-  "UK": 1378,
+  "US": 6642,
+  "UK": 1607,
   "International": 94
  },
  "by_level": {
-  "university": 6253,
-  "regional": 532,
+  "university": 6642,
+  "regional": 761,
   "international": 700,
   "national": 240
  },
  "by_region_level_meets": {
-  "US|university": 174,
-  "UK|regional": 2,
+  "US|university": 178,
+  "UK|regional": 3,
   "UK|international": 1,
   "UK|national": 1,
   "International|international": 1
  },
- "latest_date": "2026-12-03"
+ "latest_date": "2026-12-06"
 }
