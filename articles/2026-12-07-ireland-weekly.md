@@ -3,6 +3,7 @@ title: "Wiffen Takes Two World Silvers as Walshe and McSharry Break Irish Record
 date: 2026-12-07
 location: "Dublin, Ireland"
 summary: "Daniel Wiffen won silver in the 1500 and 800 free at the World Aquatics Swimming Championships (25m) in Beijing, where Ellen Walshe and Mona McSharry lowered Irish records and Ireland reached eight finals. Swim Ireland named Mary McMorrow its permanent CEO."
+author: "Paddy Keane"
 region: "Ireland"
 clubs:
   - National Centre Dublin

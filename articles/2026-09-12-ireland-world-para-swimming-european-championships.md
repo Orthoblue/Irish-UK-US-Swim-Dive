@@ -4,6 +4,7 @@ date: 2026-09-12
 meet: "World Para Swimming European Championships 2026"
 location: "Kocaeli, Turkey"
 summary: "Róisín Ní Riain retained her European S13 100m backstroke title and added two silvers, and Dearbhaile Brady won three silvers and a bronze, as Ireland left the World Para Swimming European Championships with seven medals."
+author: "Paddy Keane"
 region: "Ireland"
 ---
 
@@ -27,9 +28,9 @@ The 10-strong team included six swimmers making their senior international champ
 | Silver | W 50m freestyle S6 | Dearbhaile Brady | 35.48 |
 | Bronze | W 100m breaststroke SB6 | Dearbhaile Brady | 1:44.49 |
 
-Ní Riain qualified first for the 100 back final in 1:10.03, then dropped almost four seconds at night to win in 1:06.21, which Paralympics Ireland reported as a personal best. She was 2.80 seconds clear of Italy’s Carlotta Gilli (1:09.01), with Great Britain’s Ursula Carroll third in 1:10.56.
+Ní Riain qualified first for the 100 back final in 1:10.03, then dropped almost four seconds at night to win in 1:06.21, which Paralympics Ireland reported as a personal best. She was 2.80 seconds clear of Italy’s Carlotta Gilli (1:09.01), with a Great Britain swimmer third in 1:10.56.
 
-Gilli edged Ní Riain twice. In the S13 100 free, Ní Riain qualified third in 1:01.85 and took silver in 1:00.52, 0.31 behind Gilli (1:00.21) and ahead of Spain’s Emma Feliu Martin (1:00.92). In the SM13 200 IM, Ní Riain led Gilli at the 150 (1:51.50 to 1:52.45) before Gilli came home to win in 2:26.43; Ní Riain took silver in 2:28.15, more than 10 seconds faster than her 2:38.44 heat, with Russia’s Sofiia Mezhinskaia third in 2:30.76.
+Gilli edged Ní Riain twice. In the S13 100 free, Ní Riain qualified third in 1:01.85 and took silver in 1:00.52, 0.31 behind Gilli (1:00.21) and ahead of Spain’s Emma Feliu Martin (1:00.92). In the SM13 200 IM, Ní Riain led Gilli at the 150 (1:51.50 to 1:52.45) before Gilli came home to win in 2:26.43; Ní Riain took silver in 2:28.15, more than 10 seconds faster than her 2:38.44 heat, with a Russian swimmer third in 2:30.76.
 
 Ní Riain also finished fourth twice: in the SB13 100 breaststroke in 1:18.96, 0.80 from bronze, and in the S13 50 free in 28.49, after qualifying fourth in 28.72. She was fifth in the S13 400 free in 4:49.19.
 

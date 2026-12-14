@@ -3,6 +3,7 @@ title: "National Centre Limerick Supplies 15 of 68 as Walshe, McSharry and Wiffe
 date: 2026-09-30
 location: "Dublin, Ireland"
 summary: "Swim Ireland named 68 swimmers to its 2026–27 National Programme, with 15 from National Centre Limerick and five from National Centre Dublin, as the new season opened with the Liffey Swim and European para medals for both centres."
+author: "Paddy Keane"
 region: "Ireland"
 ---
 
@@ -18,7 +19,7 @@ Swim Ireland said its entry standards were “deliberately demanding” and base
 
 ## National Centres
 
-**National Centre Limerick** has 15 swimmers on the programme, all coached by John Szaranek. Five are in the Performance cohort: Evan Bailey, Jack Cassin, Eoin Corby, Ellie McCartney and Shortt. Seven are on the Senior Pathway: Adam Bradley, Niamh Connery, Ashling McCarthy, Christian O’Brien, Denis O’Brien, Cormac Rynn and one other swimmer. Dylan Mc Grath and Lucy O’Brien are on the Junior Pathway, along with one other swimmer.
+**National Centre Limerick** has 15 swimmers on the programme, all coached by John Szaranek. Five are in the Performance cohort: Evan Bailey, Jack Cassin, Eoin Corby, Ellie McCartney and Shortt. Seven are on the Senior Pathway: Adam Bradley, Niamh Connery, Ashling McCarthy, Christian O’Brien, Denis O’Brien, Cormac Rynn and one other swimmer. Lucy O’Brien and two other swimmers are on the Junior Pathway.
 
 **National Centre Dublin**, coached by Steve Beckerleg, has five: Tom Fannon and brothers Daniel and Nathan Wiffen in the Performance group, and Killian O’Loughlin-Brophy and one other swimmer on the Senior Pathway. A Coolmine swimmer, who is listed under the Dublin Pathway with Beckerleg as his coach, is also on the Senior Pathway.
 
@@ -26,7 +27,7 @@ Both centres also won medals at the World Para Swimming European Championships i
 
 ## Clubs
 
-Templeogue SC has five swimmers on the programme. Walshe is in the Performance group under Brian Sweeney, and four of its swimmers are on the Junior Pathway. Dolphin SC has three Junior Pathway swimmers, including Tadhg O’Brien. Sundays Well SC’s Garvan Gillard and one other swimmer, and Celtic Waves SC’s Ned Rooney and one other swimmer, are also on the Junior Pathway, as are two swimmers each from Coolmine SC, Trojan SC and Tallaght SC. Blackrock SC’s Phelim Hanley is on the Junior Pathway too, along with one swimmer each from Aer Lingus SC, NAC SC and Limerick SC. Two more Junior Pathway swimmers, from Aer Lingus and Drogheda, are listed under the Dublin Pathway.
+Templeogue SC has five swimmers on the programme. Walshe is in the Performance group under Brian Sweeney, and four of its swimmers are on the Junior Pathway. Dolphin SC has three Junior Pathway swimmers, including Tadhg O’Brien. Sundays Well SC has two Junior Pathway swimmers, and Celtic Waves SC’s Ned Rooney and one other swimmer are also on the Junior Pathway, as are two swimmers each from Coolmine SC, Trojan SC and Tallaght SC. Blackrock SC’s Phelim Hanley is on the Junior Pathway too, along with one swimmer each from Aer Lingus SC, NAC SC and Limerick SC. Two more Junior Pathway swimmers, from Aer Lingus and Drogheda, are listed under the Dublin Pathway.
 
 Several southern clubs were also represented in Kocaeli. A New Ross SC swimmer reached three finals on her senior debut, Kingdom SC’s Luke O’Donoghue lowered his lifetime best twice to place eighth in the S9 100 backstroke (1:08.42), UL Wolves’ Dylan Prenderville was eighth in the S6 50 butterfly (41.49), and Celtic Waves’ Ellie Lynch was seventh in the S9 100 backstroke (1:23.20).
 
