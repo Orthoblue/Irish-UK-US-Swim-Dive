@@ -37,7 +37,7 @@ Brady’s week began with silver in the SM6 200 IM in 3:20.78, behind Germany’
 
 Brady closed the championships with bronze in the SB6 100 breaststroke in 1:44.49, more than two and a half seconds under the 1:47.03 she swam in the morning heats, which Paralympics Ireland reported as a lifetime best. Ukraine’s Veronika Korzhova won in 1:41.30 and Hungary’s Evelin Szaraz was second in 1:43.23.
 
-Emersyn Scully of New Ross SC reached three finals on her senior debut. She was sixth in the S14 100 backstroke in 1:16.68, after 1:16.72 in the heats; sixth in the SB14 100 breaststroke in 1:24.90, after qualifying eighth in 1:25.89; and eighth in the SM14 200 IM in 2:44.30, after 2:45.08 in the heats.
+A New Ross SC swimmer reached three finals on her senior debut. She was sixth in the S14 100 backstroke in 1:16.68, after 1:16.72 in the heats; sixth in the SB14 100 breaststroke in 1:24.90, after qualifying eighth in 1:25.89; and eighth in the SM14 200 IM in 2:44.30, after 2:45.08 in the heats.
 
 Kingdom SC’s Luke O’Donoghue lowered his lifetime best twice in the S9 100 backstroke, qualifying eighth in 1:08.74 and placing eighth in the final in 1:08.42. UL Wolves’ Dylan Prenderville set a lifetime best of 41.31 to qualify for the S6 50 butterfly final, where he was eighth in 41.49. Celtic Waves’ Ellie Lynch, also on her debut, was seventh in the S9 100 backstroke final in 1:23.20.
 
