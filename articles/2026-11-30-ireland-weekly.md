@@ -11,6 +11,13 @@ clubs:
   - Galway Swimming Club
   - Longford SC
   - Templeogue
+  - Shark Swimming Club
+  - University of Galway
+  - County Sligo Swim Club
+  - Athlone Swimming Club
+  - Ballina Dolphins
+  - Claremorris SC
+  - Tuam Swimming Club
 swimmers:
   - Ellen Walshe
   - Daniel Wiffen
@@ -24,7 +31,20 @@ swimmers:
   - Evan Bailey
   - Matthew Hamilton
   - Izabella Lehany Mc Goldrick
-  - Ellarose Myers
+  - Muireann Carey
+  - Scott Duda
+  - Miks O'Flaherty
+  - Senan Nee
+  - Eoin Connery
+  - Noah Cunningham Flaherty
+  - Eidhne Kennedy
+  - James Meehan
+  - Darragh Flanagan
+  - Leon Coll
+  - Mark Conroy
+  - Meadbh Burke
+  - Ciara Mooney
+  - Siofra Mac Namara
 ---
 
 # Walshe, Wiffen and Debutant McMillan Lead Ireland Into Beijing as Galway Win Connacht Shield and Longford Sweep the Relays
@@ -35,17 +55,15 @@ Ireland's ten-strong team for the World Aquatics Swimming Championships (25m) ar
 
 ## Beijing: Ireland's day-one line-up
 
-Olympians Mona McSharry, Ellen Walshe and Daniel Wiffen head a squad that also includes Ellie McCartney, Lottie Cullen, McMillan, Nathan Wiffen, Eoin Corby, John Shortt and Evan Bailey. RTÉ reported that Swim Ireland had originally planned to send just five.
+Olympians Mona McSharry, Ellen Walshe and Daniel Wiffen head a squad that also includes Ellie McCartney, Lottie Cullen, McMillan, Nathan Wiffen, Eoin Corby, John Shortt and Evan Bailey.
 
-On Tuesday morning, Cullen and Shortt open their programmes in the women's and men's 100 backstroke. Walshe and McMillan race the women's 200 IM. The men's 1500 free is a timed final, so Nathan Wiffen swims in the morning session and Daniel Wiffen in the fastest heat during the evening finals session. All of the Irish swimmers race between 2:30 a.m. and 5:30 a.m. Irish time, apart from Daniel Wiffen, who is due off at 12:23 p.m.
+On Tuesday morning, Cullen and Shortt open their programmes in the women's and men's 100 backstroke. Walshe and McMillan race the women's 200 IM. The men's 1500 free is a timed final, so Nathan Wiffen swims in the morning session and Daniel Wiffen in the fastest heat during the evening finals session.
 
-McMillan, 22, finished eighth in the 200 IM final for Canada at the 2024 World Championships (50m) in Doha. She qualifies for Ireland through her father's family. After graduating from the University of Southern California, she moved to Ireland and joined Steve Beckerleg's group at the National Centre in Dublin, and she switched her international allegiance this year. The 200 IM is her only event in Beijing. She spent much of last year rehabilitating a rotator cuff injury, and she told RTÉ Sport she has been "putting down some of my best training times" since joining the programme. "As many chances as I can get to be in the pool wearing the Irish flag, that's the goal," she said. RTÉ also reported that Walshe looks set to move to Australia to train full-time once the championships end.
-
-Previewing the men's backstroke on Nov. 25, SwimSwam picked Shortt, 19, for bronze in the 200 back. It noted that he won the 2025 European short course title in a World Junior Record of 1:47.89 and swam 1:49.02 in Madrid earlier this month.
+McMillan, 22, finished eighth in the 200 IM final for Canada at the 2024 World Championships (50m) in Doha. She qualifies for Ireland through her father's family. After graduating from the University of Southern California, she moved to Ireland and joined Steve Beckerleg's group at the National Centre in Dublin, and she switched her international allegiance this year. The 200 IM is her only event in Beijing. She spent much of last year rehabilitating a rotator cuff injury, and she told RTÉ Sport she has been "putting down some of my best training times" since joining the programme. "As many chances as I can get to be in the pool wearing the Irish flag, that's the goal," she said.
 
 ## U.S. Open team named
 
-On Nov. 24 Swim Ireland named seven swimmers for the U.S. Open (50m), Dec. 2–5 in Austin. Olympians Darragh Greene (Gold Coast) and Grace Davison (University of Stirling) lead the team. They are joined by European finalist and Irish record holder Jack Kelly (Texas Longhorns, coached by Bob Bowman), who trains in Austin, along with Adam Bradley, Jack Cassin, Liam Custer (Stanford) and Matthew Hamilton (Auburn). "We want them to put themselves in a position to progress through the rounds, deliver in the heats and then find a way to improve again in the finals," National Performance Director Andy Reid said.
+On Nov. 24 Swim Ireland named seven swimmers for the U.S. Open (50m), Dec. 2–5 in Austin. Olympians Darragh Greene (Gold Coast) and Grace Davison (University of Stirling) lead the team. They are joined by European finalist and Irish record holder Jack Kelly (Texas Longhorns, coached by Bob Bowman), who trains in Austin, along with Adam Bradley, Jack Cassin, Liam Custer (Stanford) and Matthew Hamilton (Auburn).
 
 ## National Centres
 
@@ -61,13 +79,15 @@ Galway Swimming Club won the Connacht Championship Shield with 101.05 points. Lo
 
 Longford won all six relays: the mixed 200 free (1:40.68) and mixed 200 medley (1:53.64), the open 200 free (1:38.54) and 200 medley (1:48.59), and the girls' 200 free (1:56.62, 0.23 ahead of Athlone's B team) and 200 medley (2:02.91).
 
-Longford's Izabella Lehany Mc Goldrick, 16, won five individual events: the 50 free (26.72), 100 free (58.30), 50 back (29.61), 100 back (1:03.37) and 100 IM (1:06.98). Galway's Ellarose Myers, 15, also won five: the 50 breast (35.53), 100 breast (1:15.94), 200 breast (2:41.55), 200 IM (2:29.85) and 400 IM (5:22.66). Clubmate Muireann Carey, 17, won four: the 50 fly (29.09), 100 fly (1:04.92), 200 fly (2:26.32) and 200 back (2:20.61).
+Longford's Izabella Lehany Mc Goldrick, 16, won five individual events: the 50 free (26.72), 100 free (58.30), 50 back (29.61), 100 back (1:03.37) and 100 IM (1:06.98). Galway's Muireann Carey, 17, won four: the 50 fly (29.09), 100 fly (1:04.92), 200 fly (2:26.32) and 200 back (2:20.61). A 15-year-old Galway swimmer also won five, across the breaststroke and medley events.
 
-Among the men, Longford's Scott Duda, 17, won the 100 back (56.60), 200 back (2:03.16), 200 IM (2:08.25) and 400 IM (4:34.28). Teammate Miks O'Flaherty won the 50 free (23.64), 50 fly (25.80) and 100 free (52.56, after leading prelims in 50.61). Galway's Senan Nee took the distance double, the 400 free (4:17.57) and 800 free (9:03.90), as well as the 200 free (1:59.24). Shark's Eoin Connery (200 breast, 2:25.60) and Noah Cunningham Flaherty (1500 free, 18:49.16) and University of Galway's Eidhne Kennedy (100 breast, 1:06.45) were also winners.
+Among the men, Longford's Scott Duda, 17, won the 100 back (56.60), 200 back (2:03.16), 200 IM (2:08.25) and 400 IM (4:34.28). Teammate Miks O'Flaherty, 17, won the 50 free (23.64), 50 fly (25.80) and 100 free (52.56, after leading prelims in 50.61). Galway's Senan Nee, 17, took the distance double, the 400 free (4:17.57) and 800 free (9:03.90), as well as the 200 free (1:59.24). Shark's Eoin Connery, 16 (200 breast, 2:25.60), and Noah Cunningham Flaherty, 16 (1500 free, 18:49.16), and University of Galway's Eidhne Kennedy (100 breast, 1:06.45) were also winners.
+
+There were silvers for several more 16- and 17-year-olds. County Sligo's James Meehan, 16, won the 50 back (27.81) and was second in the 100 back (1:00.36), 200 back (2:09.96), 200 IM (2:16.25) and 400 IM (4:54.16). Athlone's Darragh Flanagan, 16, was second in the 100 fly (58.67) and 100 free (53.11). Shark's Leon Coll, 16, was second in the 200 free (2:03.28) and 400 free (4:23.74), and Ballina Dolphins' Mark Conroy, 17, in the 200 breast (2:28.86). Among the girls, Claremorris' Meadbh Burke, 17, was second in the 200 back (2:29.07), Tuam's Ciara Mooney, 17, in the 200 IM (2:30.99) and Athlone's Siofra Mac Namara, 17, in the 50 breast (35.82).
 
 ## Around the regions
 
-On Nov. 24 Swim Ireland advertised a 12-month, part-time maternity-cover post as Regional Pathway Development Coach (Munster), running from Feb. 1, 2027. The coach will deliver the Munster Regional Programme and the Cork Pathway Hub. Applications close on Dec. 18.
+On Nov. 24 Swim Ireland advertised a 12-month maternity-cover post as Regional Pathway Development Coach (Munster), from Feb. 1, 2027. Applications close on Dec. 18.
 
 ## Up next
 
@@ -80,7 +100,6 @@ The World Aquatics Swimming Championships (25m) run Dec. 1–6 in Beijing, and t
 - Swim Ireland, World Champs & U.S. Open meet info (Nov. 24): [https://swimireland.ie/2026/11/24/world-champs-us-open-meet-info/](https://swimireland.ie/2026/11/24/world-champs-us-open-meet-info/)
 - Swim Ireland, Ireland team named for U.S. Open Championships (Nov. 24): [https://swimireland.ie/2026/11/24/ireland-team-named-for-us-open-championships-in-austin/](https://swimireland.ie/2026/11/24/ireland-team-named-for-us-open-championships-in-austin/)
 - Swim Ireland, Beijing team announcement (Nov. 19, background): [https://swimireland.ie/2026/11/19/ireland-name-ten-strong-team-for-world-aquatics-swimming-championships-25m-in-beijing/](https://swimireland.ie/2026/11/19/ireland-name-ten-strong-team-for-world-aquatics-swimming-championships-25m-in-beijing/)
-- SwimSwam, SC Worlds men's backstroke preview (Nov. 25): [https://swimswam.com/2026-sc-worlds-previews-tantalizing-kos-v-coetze-showdown-on-tap-in-mens-backstroke/](https://swimswam.com/2026-sc-worlds-previews-tantalizing-kos-v-coetze-showdown-on-tap-in-mens-backstroke/)
 - Swim Ireland Connacht, Galway crowned Connacht Championship winners (Nov. 27): [https://swimconnacht.com/2026/11/27/galway-swimming-club-crowned-2026-connacht-championship-winners/](https://swimconnacht.com/2026/11/27/galway-swimming-club-crowned-2026-connacht-championship-winners/)
 - Swim Ireland Connacht, Regional SC Championships results (posted Nov. 23): [https://swimconnacht.com/wp-content/uploads/2026/11/results-3.zip](https://swimconnacht.com/wp-content/uploads/2026/11/results-3.zip) (results index: [https://swimconnacht.com/results/](https://swimconnacht.com/results/))
 - Swim Ireland Connacht, championships venue and dates: [https://swimconnacht.com/2026/10/14/2026-connacht-regional-short-course-championships/](https://swimconnacht.com/2026/10/14/2026-connacht-regional-short-course-championships/)
