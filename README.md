@@ -39,6 +39,7 @@ The story, then results tables, then a Sources list of URLs.
 ```
 
 - `date` is an unquoted `YYYY-MM-DD`. It is the date used for ordering.
+- `author` is optional: the writer's name, for example `author: "First Last"`. When set, the article header and the headline cards show "By First Last", and the page's structured data names that person as the author. Leave it out and nothing changes.
 - `title`, `meet`, `location`, `summary`, `region`, `clubs`, and `swimmers` are optional.
 - `region` is a short label. The site’s filters use, in this order, `UK`, `USA`, `Ireland`, `Northern Ireland`, `England`, `Scotland`, and `Wales`. Aliases such as `South West England` or `US` are mapped to those labels at build time; see [`_data/regions.yml`](_data/regions.yml). Comma-separated values are allowed for a story that covers more than one, for example `Ireland, UK, USA`. A value that does not map, such as `International`, stays on the article but is not a standard filter option.
 - `clubs` and `swimmers` are YAML lists. Name the swimmers the story is about, not every row of a results table.
