@@ -1,5 +1,6 @@
 ---
 title: "Santa Skills in Sheffield Is the Only British Diving Meet This Week"
+author: "Tom Springer"
 date: 2026-12-11
 location: "United Kingdom"
 region: "UK"
