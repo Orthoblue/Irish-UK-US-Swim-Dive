@@ -4,6 +4,7 @@ date: 2026-09-19
 meet: "Okehampton Otters Low L4 Early Season Meet"
 location: "Parklands Leisure Centre, Okehampton"
 summary: "Tavistock Swimming Club brought 22 swimmers to the Okehampton Otters Low Level 4 Early Season Meet on 19 September and collected 47 age-group medals, 15 of them gold. Lily Shutt won three events, and Lottie Squire, Rosie Warren-Green and Sophia Brayne each won two."
+author: "Richard Tamar"
 region: "South West England"
 ---
 
