@@ -4,6 +4,7 @@ date: 2026-11-08
 meet: "Swim England South West Winter Championships"
 location: "Millfield School, Street, Somerset"
 summary: "Lexi Mulcahy won six events for Plymouth College Aquatics at the Swim England South West Winter Championships at Millfield. Aiden Symons-Brown and Reid Jones led a Devonport Royal one-two in the men's 16 and over 50m freestyle, Isla Baggott won three times for Plymouth Leander, and Zoe Cawsey took two titles for Caradon."
+author: "Richard Tamar"
 region: "South West England"
 ---
 

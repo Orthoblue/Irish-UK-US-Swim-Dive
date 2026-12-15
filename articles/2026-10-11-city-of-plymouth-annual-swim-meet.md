@@ -4,6 +4,7 @@ date: 2026-10-11
 meet: "City of Plymouth Annual Swim Meet"
 location: "Plymouth Life Centre, Plymouth"
 summary: "Plymouth Leander collected 125 age-group medals at the City of Plymouth Annual Swim Meet, 3-4 and 11 October. Maria Nanu won seven events for Devonport Royal, Harry Stevens took five for Plymouth College Aquatics, and Charlotte Walker won twice for Tavistock."
+author: "Richard Tamar"
 region: "South West England"
 ---
 

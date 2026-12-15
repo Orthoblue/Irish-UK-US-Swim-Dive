@@ -4,6 +4,7 @@ date: 2026-10-04
 meet: "Dorset Development Competition"
 location: "Littledown, Bournemouth"
 summary: "None of the Plymouth and Cornwall priority clubs appeared at the Dorset Development Competition on 3-4 October at Littledown. Poole led the compiled age-group medal list with 161 medals, ahead of Swim Bournemouth and Seagulls."
+author: "Richard Tamar"
 region: "South West England"
 ---
 

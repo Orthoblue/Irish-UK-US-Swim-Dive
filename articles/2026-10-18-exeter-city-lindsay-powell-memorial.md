@@ -4,6 +4,7 @@ date: 2026-10-18
 meet: "Exeter City Lindsay Powell Memorial"
 location: "Plymouth Life Centre, Plymouth"
 summary: "Diego Clark, 11, won 11 events as Plymouth College Aquatics collected 80 age-group medals at the Exeter City Lindsay Powell Memorial, 17-18 October at Plymouth Life Centre. Zoe Cawsey won seven for Caradon and Aiden Symons-Brown took four for Devonport Royal, including a 22.02 50m freestyle."
+author: "Richard Tamar"
 region: "South West England"
 ---
 
