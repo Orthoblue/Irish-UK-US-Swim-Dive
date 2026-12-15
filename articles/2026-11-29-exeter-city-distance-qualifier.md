@@ -4,6 +4,7 @@ date: 2026-11-29
 meet: "Exeter City Distance Qualifier 2026"
 location: "St Sidwells Point, Exeter"
 summary: "Plymouth College Aquatics' Julius Ennals, 13, won both the boys' 13 800m and 1500m freestyle at Exeter City's distance meet, while Mount Kelly took seven age-group titles and a clean sweep of the men's 15 1500m podium."
+author: "Richard Tamar"
 region: "South West England"
 clubs:
   - Plymouth College Aquatics

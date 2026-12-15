@@ -4,6 +4,7 @@ date: 2026-12-13
 meet: "Swim England National Winter Championships (25m)"
 location: "Ponds Forge International Sports Centre, Sheffield"
 summary: "Plymouth College Aquatics' Toby Nakamura-Drew took junior 50m butterfly silver and Lena Crisp reached three para finals, while Devonport Royal's Aiden Symons-Brown made three finals. Mount Kelly and Millfield swimmers won several junior titles."
+author: "Richard Tamar"
 region: "South West England"
 clubs:
   - Plymouth College Aquatics

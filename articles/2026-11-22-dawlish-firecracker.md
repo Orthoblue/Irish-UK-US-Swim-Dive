@@ -4,6 +4,7 @@ date: 2026-11-22
 meet: "Dawlish Firecracker 2026"
 location: "Plymouth Life Centre, Plymouth"
 summary: "Harry Stevens, 11, won seven events as Plymouth College Aquatics collected 32 gold, 13 silver and 13 bronze medals from 19 swimmers at the Dawlish Firecracker, 21–22 November at Plymouth Life Centre. Lottie Squire took three wins for Tavistock."
+author: "Richard Tamar"
 region: "South West England"
 clubs:
   - Plymouth College Aquatics
